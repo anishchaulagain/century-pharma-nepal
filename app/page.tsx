@@ -26,12 +26,12 @@ const sans = Manrope({ subsets: ["latin"], variable: "--font-sans-body" });
 
 // Update these with your real shop details.
 const STORE = {
-  address: "Main Road, Kathmandu",
+  address: "ऋषिभक्त्त मार्ग, Kathmandu, Bagmati Province 44602",
   hours: [
     ["Sun – Fri", "8:00 AM – 9:00 PM"],
     ["Saturday", "9:00 AM – 6:00 PM"],
   ],
-  phone: "+977 1-0000000",
+
 };
 
 const values = [
@@ -246,11 +246,6 @@ export default function CenturyPharmaPage() {
                 <p className="mt-1 text-teal-100/80">{STORE.address}</p>
               </div>
               <div>
-                <Phone className="text-teal-300" size={22} />
-                <p className="mt-3 font-semibold text-white">Phone</p>
-                <a href={`tel:${STORE.phone.replace(/[^\d+]/g, "")}`} className="mt-1 block text-teal-100/80 hover:text-white">
-                  {STORE.phone}
-                </a>
               </div>
               <div className="sm:col-span-2">
                 <Clock className="text-teal-300" size={22} />
